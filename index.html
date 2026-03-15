@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Rincón de Tolote | Papelería en Guadarrama</title>
+
+<style>
+:root{
+  --primary:#0d47a1;
+  --accent:#ffcc00;
+  --light:#f5f7fb;
+  --dark:#1a1a1a;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background:var(--light);
+  color:#333;
+  line-height:1.6;
+}
+
+/* NAV */
+nav{
+  background:white;
+  box-shadow:0 2px 10px rgba(0,0,0,0.08);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.nav-container{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 20px;
+}
+
+.logo{
+  font-size:1.4rem;
+  font-weight:bold;
+  color:var(--primary);
+}
+
+.nav-links a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#444;
+  font-weight:500;
+}
+
+.nav-links a:hover{color:var(--primary)}
+
+/* HERO */
+.hero{
+  background:linear-gradient(rgba(13,71,161,.8), rgba(13,71,161,.8)),
+  url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=80") center/cover;
+  color:white;
+  text-align:center;
+  padding:120px 20px;
+}
+
+.hero h1{font-size:3rem;margin-bottom:15px}
+
+.hero p{font-size:1.2rem;margin-bottom:25px}
+
+.btn{
+  display:inline-block;
+  padding:14px 30px;
+  background:var(--accent);
+  color:#333;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:8px;
+  transition:.3s;
+}
+
+.btn:hover{background:#ffb300}
+
+/* SECTIONS */
+.section{
+  max-width:1200px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+.section h2{
+  text-align:center;
+  color:var(--primary);
+  margin-bottom:40px;
+  font-size:2rem;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  gap:25px;
+}
+
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,.07);
+}
+
+.card h3{
+  color:var(--primary);
+  margin-bottom:12px;
+}
+
+/* INFO */
+.info p{margin-bottom:8px}
+
+/* FAQ */
+.faq p{margin-bottom:15px}
+
+/* CTA */
+.cta{
+  background:var(--primary);
+  color:white;
+  text-align:center;
+  padding:60px 20px;
+}
+
+/* FOOTER */
+footer{
+  background:var(--dark);
+  color:#ccc;
+  text-align:center;
+  padding:30px 20px;
+}
+
+@media(max-width:700px){
+  .hero h1{font-size:2.2rem}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-container">
+    <div class="logo">El Rincón de Tolote</div>
+    <div class="nav-links">
+      <a href="#sobre">Sobre nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <h1>Tu papelería de confianza en Guadarrama</h1>
+  <p>Material escolar, oficina y soluciones rápidas para tu día a día</p>
+  <a href="tel:918543102" class="btn">Llamar ahora</a>
+</header>
+
+<section id="sobre" class="section">
+  <h2>Sobre nosotros</h2>
+  <div class="card info">
+    <p>
+      El Rincón de Tolote es una papelería cercana y completa ubicada en el centro de Guadarrama.
+      Ofrecemos todo lo necesario para el colegio, la oficina y el día a día, con atención amable
+      y soluciones rápidas.
+    </p>
+    <p><strong>📍 Dirección:</strong> C. de la Iglesia, 3, 28440 Guadarrama, Madrid</p>
+    <p><strong>📞 Teléfono:</strong> 918 54 31 02</p>
+    <p><strong>⭐ Valoración:</strong> 4,0 / 5 (279 reseñas)</p>
+    <p><strong>🛍️ Opciones:</strong> Compra en tienda · Recogida · A domicilio</p>
+  </div>
+</section>
+
+<section id="servicios" class="section">
+  <h2>Servicios</h2>
+  <div class="grid grid-3">
+    <div class="card"><h3>Material escolar</h3><p>Todo lo necesario para estudiantes de todas las edades.</p></div>
+    <div class="card"><h3>Oficina</h3><p>Suministros para profesionales y empresas.</p></div>
+    <div class="card"><h3>Papelería general</h3><p>Artículos de escritura y organización.</p></div>
+    <div class="card"><h3>Compra en tienda</h3><p>Atención personalizada directa.</p></div>
+    <div class="card"><h3>Recogida</h3><p>Haz tu pedido y recógelo cómodamente.</p></div>
+    <div class="card"><h3>A domicilio</h3><p>Recibe tus productos sin desplazarte.</p></div>
+  </div>
+</section>
+
+<section id="beneficios" class="section">
+  <h2>Beneficios</h2>
+  <div class="grid grid-3">
+    <div class="card"><h3>Atención cercana</h3><p>Trato profesional y amable.</p></div>
+    <div class="card"><h3>Gran surtido</h3><p>Todo en un solo lugar.</p></div>
+    <div class="card"><h3>Ubicación céntrica</h3><p>Fácil acceso en Guadarrama.</p></div>
+    <div class="card"><h3>Opciones flexibles</h3><p>Compra como prefieras.</p></div>
+    <div class="card"><h3>Para todos</h3><p>Familias, estudiantes y profesionales.</p></div>
+    <div class="card"><h3>Espacio inclusivo</h3><p>Ambiente amigable y respetuoso.</p></div>
+  </div>
+</section>
+
+<section id="faq" class="section faq">
+  <h2>Preguntas frecuentes</h2>
+  <div class="card">
+    <p><strong>¿Dónde está ubicada la tienda?</strong><br>
+    En C. de la Iglesia, 3, Guadarrama, Madrid.</p>
+
+    <p><strong>¿Puedo comprar sin entrar?</strong><br>
+    Sí. Ofrecemos recogida y entrega a domicilio.</p>
+
+    <p><strong>Horario:</strong><br>
+    Lunes a jueves: 8:30–13:30 / 16:30–19:30<br>
+    Viernes: 8:30–13:30<br>
+    Sábado y domingo: 8:00–13:30</p>
+
+    <p><strong>¿Qué venden?</strong><br>
+    Material escolar, oficina y papelería en general.</p>
+  </div>
+</section>
+
+<section id="contacto" class="cta">
+  <h2>¡Visítanos hoy!</h2>
+  <p>Encuentra todo lo que necesitas con atención cercana y profesional.</p>
+  <p><strong>📞 918 54 31 02</strong></p>
+  <a href="tel:918543102" class="btn">Llamar ahora</a>
+</section>
+
+<footer>
+  <p>© 2025 El Rincón de Tolote — Guadarrama, Madrid</p>
+</footer>
+
+</body>
+</html>
